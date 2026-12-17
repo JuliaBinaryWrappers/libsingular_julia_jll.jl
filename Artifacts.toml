@@ -1,627 +1,627 @@
 [[libsingular_julia]]
 arch = "aarch64"
-git-tree-sha1 = "466de3dbb11439205d1be9baa6cc4e5aa7f31c9d"
+git-tree-sha1 = "b715a48e0d0c04a9d782a97d997a60ab56e4b894"
 julia_version = "1.10.0"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "4a6edb0c7d11c5f85ac3225fcccef6b56b52cd0ba13813bb2632755d29bf57fd"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
+    sha256 = "a3f7256c0a6f4b6d97e78d937bcbe1641ccf5a6c7e35e034ee24e4014d762f3a"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-apple-darwin-julia_version+1.10.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
-git-tree-sha1 = "c776ad7dd7aca3d2185e302f2975cac498fe9034"
+git-tree-sha1 = "4731516c31a5ad37d178b936fb05b39938ac18ec"
 julia_version = "1.11.1"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "8964e8151ba1a886bfa4391fa60825c1b205acabee8706ee2b9041deebfe5fcc"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
+    sha256 = "6197684c946f8a664931f6c57f63a10222a0ff3937a919977ed9b7940f58e0cd"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-apple-darwin-julia_version+1.11.1.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
-git-tree-sha1 = "3a0e75588a8ddad4f5b2dff10f4e7f8866906a3c"
+git-tree-sha1 = "1aea2e93b6310b18bd124a28ccbe92175d6dde30"
 julia_version = "1.12.0"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "c4413a931dea8e5d3da2d1e90de42ca0ee7e8ffc66623b070054a91339d838f5"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
+    sha256 = "62a8fa04a4c38a88c6748a6a920aa4ba154e49e84a49a2f2cf1ceef959e7ba99"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-apple-darwin-julia_version+1.12.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
-git-tree-sha1 = "ca8e2c2fe6aec6dc044ad1e0857ca01f13e2a323"
+git-tree-sha1 = "5c4257375b999972e45aeef21aa28d608f758085"
 julia_version = "1.13.0"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "adadbf89aee6eae37171941d06e5d75fba17c2e504317738a4134278920455d1"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-apple-darwin-julia_version+1.13.0.tar.gz"
+    sha256 = "3f81934c5026cf639163a661ffd562438dec6ac17a04fe863db349aab1c2b843"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-apple-darwin-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
-git-tree-sha1 = "a44432cbb1267cbd57149464608feee022deee12"
+git-tree-sha1 = "2057037bc7c565b4f7cb7b4f377ecb245ff0f8f3"
 julia_version = "1.14.0"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "bef50eb1b7d7d4451dacdf4432309506b3df803f70e9c1b0b17e545ed265096c"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-apple-darwin-julia_version+1.14.0.tar.gz"
+    sha256 = "2fb0914ad43164e743ce1e933721af1b03c15e75d6ddea9d7ce75cede2431743"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-apple-darwin-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
-git-tree-sha1 = "ccd066035f8681d24de1fb689fdf63bd01987e5a"
+git-tree-sha1 = "1f7496bc55746c14c70589d60e79083657c862af"
 julia_version = "1.15.0"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "c113e556e0f2a981086fa8921eda3a6ce27ff03db801866a38b82436dea2f7f1"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-apple-darwin-julia_version+1.15.0.tar.gz"
+    sha256 = "8a83e9d73d508f540671e30995d75a3019e60f1be0ba106c97620fb69965d6e1"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-apple-darwin-julia_version+1.15.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "199810d581e4a99924969ecae641593d92907e11"
+git-tree-sha1 = "0b71a4e807e921bbb5e029a2b059a410533ccb80"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "4264d6e1af1bf7aff2a220b27e3408a34a8507752f3c02a33a340ff323b231ff"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "6025bdc1f5fc079e7077823bce38eea78da9429dc00a64bd28457afeefcf6e0c"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "32ace6b7bf04c22073816508d772acbe3438d99f"
+git-tree-sha1 = "423f7f653b69799a9a30f867226b68567ee1fca3"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "9b150ceac2631b6a36956ea9152a60a1733dde0c5922deb3d4c672a9f9782d76"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "d36e066f4002fdd58501c6052098c92b84843719b982f44267722d94f66a344c"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a4f15c66f321b3d262570572e37f907eb74411ef"
+git-tree-sha1 = "4322481808203d4fb1929ca8ab770f942fe4bf1b"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "ceada6de04a780cac455ca926e36ee19aad00f41ed5b964ba850e391c7de861a"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "36ae05ccbc6261c274de43391cb9d3a42d6e325ab9d9f245e94642d7d2772727"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6b8fe2a214292aa12b1fa0c30e7f0c0aeacb733a"
+git-tree-sha1 = "9b6d1a6c7edf1b23c2306038036fe383485161b9"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "410d6c796faa01d103b844bcc08ac6af710d4b946f449e113c3a524bfd013db0"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "cb5706d6225b605894e428952e7631883bb649493f9684fd0b42045911e681b7"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "61c1b9116366209d4008f9b0609f998632d5e0c6"
+git-tree-sha1 = "e2b297f71e88ba6fd4507f0a86f96380c64ffef8"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "ebcb6a26ceacf7b8f6c398184cf79ff57eb34ecc30f060bc4c595a094079cb29"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "62c8721427dd2552580e2aa7ae4516dd3e4a8fcad3c40b0418c7e20795137bdb"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "837e11914a23408555be89e740bb158258b90d60"
+git-tree-sha1 = "7b744c3bee8c783c48606abd201a75410715eb8c"
 julia_version = "1.15.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "8b8365a8166a85f7050f624e5e38388996869a74adda8c540c4f147ff22bf453"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "8e5abec2bc8b87214f598a20634918c083121a5acd9b71a051adcee55ac99b83"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "7bc7af1d012212e3935a408bb3b6bf173c901cc0"
+git-tree-sha1 = "37e4ab0e6f4046e7729bc7e7ac3ba8a569aeda9c"
 julia_version = "1.10.0"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "ef663054c63321c188066370ae1a1a2d514add95bf9eb54605d84521d52576b1"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "5644da279760b444e7cb3d49f6f972a71bd7f5869e20341e8528a0158be4a2e5"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5d589cba0c78a4f1874ef2c701f0a1a5e15ebf19"
+git-tree-sha1 = "28d4b6fe88868a97cb9678aea5d53052d18f4c45"
 julia_version = "1.11.1"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "28d6c803d0853cb0c239c801ccab9b4f25b6a7bcf3e22b46b193d0eac894e1ab"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "334e6dbf57d929b4d40ffe8087fdf6a0525893ea1cd9bc83d00b3811b0b8e993"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e2b33c11f1ecbde042ee41ed17cca640e255f1bb"
+git-tree-sha1 = "f1463aa83ea967235576829ca5d6e350b229a77c"
 julia_version = "1.12.0"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "a9e2e25ad2f48e097c3107349a42fdf759e2f7960f6d4c9cf1a70326e547f9a0"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "29daf6de664350e51e99a370b73de6240b32cfe314198e822945fd4bb9239766"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a59f4bd40140f98cac12b1f35feee37f56c9951f"
+git-tree-sha1 = "b9cd00841684fc54b410e973a579e71df4016182"
 julia_version = "1.13.0"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "99fe15c7b996e3985187c71d9dd1e17084b9e0854ca5c895815093127f2c41a7"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "4d0176a5cabf4c3de5c9308a30b861bc61a529b1caf2db93ba4e04cb74085563"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3b7b04fee1bec78e8bf289ecc58738601d4e3d8b"
+git-tree-sha1 = "b7b186c9d969ca2bea894d17381f319bf5ab53d7"
 julia_version = "1.14.0"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "c6fced9582d40b0b9cdfe34a936f8a13ebf99ed3d204f3b308fe6c21db2f3387"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "aa79db3a498c7b2e13bccf310286ca74879e540fa18cb2e0118f9aa232d5a95a"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a22ddcd1be77368eb5510c483ac8b07ca8a83d56"
+git-tree-sha1 = "f558a0a0261b70981e1edc50c64840114d95c186"
 julia_version = "1.15.0"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "100bc84836307bd77fb7588138622c4cc9f6fb4f39a96381b8fd0cd1cf2528f2"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-linux-musl-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "7216369fdfbecb90db6a5abf89265e07df56e85bf5bb59b51d1dfc7281030380"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-linux-musl-cxx11-julia_version+1.15.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
-git-tree-sha1 = "9e4d7f4654de27333a1a302263e4b594032efdae"
+git-tree-sha1 = "8b7ff1237e8e17e034fb6aac50d224e88e86ba38"
 julia_version = "1.12.0"
 os = "freebsd"
 
     [[libsingular_julia.download]]
-    sha256 = "f435da1b6e868ef32aaecd72e79942122361a92235001b4650cb8ac739b5bc6a"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-unknown-freebsd-julia_version+1.12.0.tar.gz"
+    sha256 = "6259fde2e2077c9b74608641b3450d13aec447cd5bdeae550a916da9ae8d4b81"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-unknown-freebsd-julia_version+1.12.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
-git-tree-sha1 = "6b9f1de67554ab39a779f498fca555d10d2df8d2"
+git-tree-sha1 = "b7cdac9f033b927641d6a85d311805e387d797d4"
 julia_version = "1.13.0"
 os = "freebsd"
 
     [[libsingular_julia.download]]
-    sha256 = "92e9ce6baa3d3b361c0ea68548f2b1b115dad37ab39b6b1223be76ffefe61b68"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-unknown-freebsd-julia_version+1.13.0.tar.gz"
+    sha256 = "d2ba7ac6a3e2adfe7e99f859f1f7845debf3f8c7423a6e9df918825ca2d76874"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-unknown-freebsd-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
-git-tree-sha1 = "4de255d0bcf800bced0b1f9d8f702f009530ee0d"
+git-tree-sha1 = "733829bb298a1e587a260b217dc4272effb8b3ae"
 julia_version = "1.14.0"
 os = "freebsd"
 
     [[libsingular_julia.download]]
-    sha256 = "3653a6147bea3efc00961a8b4be52478991fa22d0627c32aaaeb681610045277"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-unknown-freebsd-julia_version+1.14.0.tar.gz"
+    sha256 = "5b58bb0a43897f0d8792a42a33bb17030e4fb009e17764d4caee7b2a99caca3b"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-unknown-freebsd-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "aarch64"
-git-tree-sha1 = "04b86c4c99f69dca8d13435da49de9c4392dc913"
+git-tree-sha1 = "d37bff5d1f8b768925d2d84e4e0799c688ae5baf"
 julia_version = "1.15.0"
 os = "freebsd"
 
     [[libsingular_julia.download]]
-    sha256 = "233c4c2eda404daf9a60b4f830747b7192a18c1dbd0fb472bfe840c64d108d57"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.aarch64-unknown-freebsd-julia_version+1.15.0.tar.gz"
+    sha256 = "0c2766d65e2cea06383ccad900a552ecb76e08eeb473a684c4b3e7d8d3675de0"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.aarch64-unknown-freebsd-julia_version+1.15.0.tar.gz"
 [[libsingular_julia]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a0c593959842361dc537f8315c1e3f6fb5d7ad67"
+git-tree-sha1 = "5da99b118a4f27c1d19d7d5ba3df2326efedbc2e"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "1ffdb8c2ef33e30c5df4dadc5d26e4e4b4c42ecebbd0603f3100b715bbd794e8"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.i686-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "caf7353e2678197617d2c41c1a21a3e00a907dca75d8c2bf12ea5e742ae6509c"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.i686-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[libsingular_julia]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "9de304034b0b05aa028bfff702ffa661ea33b062"
+git-tree-sha1 = "484f837c02bdf6d08369d2a3fe82ac56cffd3dd5"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "61519850956aa8b4909a2aad9c71a3e8355afd9e938c43e21bb8d4e78ee8d25a"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.i686-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "8c7f66fca1bf8d77649a49cdbe6a3e9296b2fedec9aa8ac98f4a2922ee9cca72"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.i686-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[libsingular_julia]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "85e349b56adbc537b48e7e67f9add25db966a634"
+git-tree-sha1 = "693071b246613cb360ccd03ab91eb5ce8651b2c8"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "b62fe9bfd989d5d6e796358b8815c86690149a3bb1a3dd025c34174903a6a39e"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.i686-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "29e7b038c241992c425d1c148f7193a895d01495cba156a9d775b6cf8dcfe153"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.i686-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[libsingular_julia]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "41f609440b83496420214baa3453f0c7452d50c7"
+git-tree-sha1 = "9f9128b820197a8d168738cb3f4fe06791dd6fd4"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "41971e0fa8f26f60d93d05ac4b03367addf9a6ff54dc975ec74dc71adbe9e9f7"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.i686-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "9d83ca484b8648eb5f2766e8151d0fd1d88ccea179c0b6e692538686d6f668ca"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.i686-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4f37400386b284077a63978dd515bd5a5f6ada66"
+git-tree-sha1 = "05587ed068cd713306c8f07f60ef8141f0e2c41b"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "f156f226efc39b87cb5d9aed6710cf947ee13a77581f20eeade9e8c25ade7acb"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.i686-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "4ea5e300078109d2c751eb5e11313ce3c5a6e7f9549b1146b4c7b687e5dd868a"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.i686-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d96e788cb6d3d09ab625ebae7ab1acda24fe2f35"
+git-tree-sha1 = "9913dffe52660ca5f8f5a021c8d6949037448dfc"
 julia_version = "1.15.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "5bafc5493aa3a42d9a11ba24cca56b0064d4c15cd86135a05156f206b291b729"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.i686-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "1a534558aa1667c6daf656f182a957ea284c525ba550b613187cfd95edfa1766"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.i686-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[libsingular_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "604b944dfe2989cc9418f3da9c5055ff28e8fee3"
+git-tree-sha1 = "46d43f15537b08d1ceae1cafd09d0ecfd0b5a4c8"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "a07b3bc4dee63d0f200a619cc5e95648a541929ef0f88890217fa36dc51f9fa2"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "150708738dd41cdcd236a421cc6458c55465fb7cccd1ae3637b7b95b791edf2a"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.powerpc64le-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[libsingular_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f919aea51a622dd8503bf814776e317006e16b31"
+git-tree-sha1 = "f5b9d4f369cde86d84a2e33bf9264b102990aad1"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "192d222de36dcb1c5a38c1a417f49e325fae735cf88a4c87702a6d154b3863c9"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "b11f5467b5566c2bfe1104628585bc1287349d4e4687c396a994604182b409e5"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.powerpc64le-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[libsingular_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d32d82428b2ddd8f2ac53a2a3c08583f7fb0c68a"
+git-tree-sha1 = "9c1be00e8d3fcc0e336edbef9265d27365ce9fbe"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "dba2bb0d4d9a57c968b9295325fd39c9d3ca3ef44d7748478b358f73512b17a6"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "2f36a28ba0ed83b1f50b083a83c0b45ca261e51317c6f2294d049eb672fa63d1"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.powerpc64le-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[libsingular_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2ef4763cae664ff8b1146e6d094199348bc3ad0e"
+git-tree-sha1 = "cff03c6bc307ba85db8d2c1935dc5ab35df49d08"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "7b817deb8867ffb29f7eb38ec0b42a7971f77294e7554a271bd41f6e4ad9eae1"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.powerpc64le-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "ff7768a097cd0255fe85930238879e9e79a8d90f8c99235c918ea148a23d80ce"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.powerpc64le-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "905304f664a2a230a6401f0a7909e87125aca749"
+git-tree-sha1 = "b34e07a36bf3b78e3683346f3a3ad699cf17c19d"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "3b8dd64da1f2588494cb56348991ed752bd13980b47b01cc78b2a1683d102f2b"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.powerpc64le-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "85096a316c2ca770e3cf934465ff3a3e371a958a1e65b0757d4fa3aff529c15f"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.powerpc64le-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "86e53363db43493614f7c917066e49ba6241419b"
+git-tree-sha1 = "8907f88630c8f014e3a4cc49007aafa083166c3f"
 julia_version = "1.15.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "ec7e78ddf31f9732fddc16ee3afaff50e91cb49976212d43e0f78f9d97abafe7"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.powerpc64le-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "ea90e02d39daecdf90f9c53186d127832fee5f760daf76b2035cf92c298e3f3d"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.powerpc64le-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[libsingular_julia]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8d4018ee82f73231b5e1cd6cad69123a3b9d381a"
+git-tree-sha1 = "6d019587461b63c9ec8d4548c7209096b1915708"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "a262374661a0e0dcbe886906a9ed9bb18179e5c292d321292f131cc38bdbd414"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.riscv64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "5f62f5a69f21ac416e184216a6ab0234be3a6ea6ae07771cad8e4ea18446802c"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.riscv64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2b953dffa3bfde4c8d55b30452fc234b345b62d6"
+git-tree-sha1 = "3045a79e2989316b847174b7cfe2305a30fe1ee7"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "4b039294f44148a0a58c03cde9706b6448ef1a45da8d9b7eb70c101d98539602"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.riscv64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "59d0b0a7d67347208c16c4f438e2df3334ceac619f36efac5b58238e3a6fbbe5"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.riscv64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "622543e863579079634db063ffef0a800b2ba44d"
+git-tree-sha1 = "adf7f24e25632c4f48c85d741c9167f9d4117860"
 julia_version = "1.15.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "745110c1828cffb093f48b730d1fe8c6aa690f449b34565be71e8883fdc1240d"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.riscv64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "cdf1d629c1d0d13c3a18752c21bc779f473e07fe788fc5fad647ccff37969f96"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.riscv64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "a544523de5be6ce141cc17a35be034c6a827b0ba"
+git-tree-sha1 = "4e63351b5f35c9ed3b46283f18974e0091369bda"
 julia_version = "1.10.0"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "3c038c1662cc67f8739de21b7a68fb3dc00b9c35fc9ff333d4d447679d01eecf"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
+    sha256 = "11264aa404841f61ef2c9e4a00aeacdabd1b5868e1f6626d7b8bc5eb67bd6106"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-apple-darwin-julia_version+1.10.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "1a3c151499271636c9440633acb66033c9ffdd82"
+git-tree-sha1 = "aa39565f45a7449c57d07aa1bc407dfb3aad8191"
 julia_version = "1.11.1"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "86fc53952762ef7a91157c22b39012a318093fc2395ed7b53352bb0480e0f667"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
+    sha256 = "082c3bb4b45851bd6c2034ad405751dfe96fd07471276b6d775edb016e067320"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-apple-darwin-julia_version+1.11.1.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "3f00372225454f90b00a97607b4e230dcd054248"
+git-tree-sha1 = "64d03c129f1d09c5386f5a5416e4bae201534e35"
 julia_version = "1.12.0"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "4c146855c0c182f39d3e41b7fa777a72ed73fbc1606a8ac26224f693f29b194a"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
+    sha256 = "61f4be339dcaaf9e85926fd51fe0090e05b53aebfcbf2a63c5137c94c4be6f16"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-apple-darwin-julia_version+1.12.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "8f5a8e2af3d1fdea841cf5a6f5e7557dcf3b6462"
+git-tree-sha1 = "3f438dc2b0af0d298574c5ab3ec039592305739e"
 julia_version = "1.13.0"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "c35889519dd47db3c59dd10238afe61227f7d4398d7f84f2085bd0ab1cb5299f"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-apple-darwin-julia_version+1.13.0.tar.gz"
+    sha256 = "42c533114b661e449693b4a3e52752542013ae11704b33ddd2c5d9e333009866"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-apple-darwin-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "63b29046b28b68190e1bb416fd865d294a016eb6"
+git-tree-sha1 = "d035f009d6de918fb4d117754abd411246ac600d"
 julia_version = "1.14.0"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "f11ff2285dadac1ad0cec24bd2ca22bf5f67c537ac3dde149b9c478e0e03456d"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-apple-darwin-julia_version+1.14.0.tar.gz"
+    sha256 = "1c5239c97cafdec751103eba705c495eff834aea58ffb6cc9c373140ec6a67fb"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-apple-darwin-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "f1338d6a82fdb448e17301cdd5a4689667ba67e7"
+git-tree-sha1 = "1bd288d1e75ce5932d684c38d9b5cafb12b8bf68"
 julia_version = "1.15.0"
 os = "macos"
 
     [[libsingular_julia.download]]
-    sha256 = "44a0b98a9fc502bee1aafad27fea6d4f298318d1d043bdb7517f94c7e57e5c4b"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-apple-darwin-julia_version+1.15.0.tar.gz"
+    sha256 = "64ded632e3b9b40f01023698529441a237c20b474cd6d9a1cc6668c36e33396f"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-apple-darwin-julia_version+1.15.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c7f41f645284f49af8f321ebf63716f87339a38f"
+git-tree-sha1 = "e2302cb1a89ee00ef5a717dcff2a83367d370965"
 julia_version = "1.10.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "01bc0bf134229635606483ee01bdc410b66f139a569a803ed756bee3f508eb5f"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "fef59efd008121d20a9b80ae5709b0870d32887413cd25a3c4239d2756c9fe9c"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-gnu-cxx11-julia_version+1.10.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "259bcaee4369f579da8d5bf8d2cf631c494ac533"
+git-tree-sha1 = "31f658016eabb6354f65c2a620d4b8340d7f107e"
 julia_version = "1.11.1"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "abf559ae4405e99fb022d8a344ebba6465ef63785b767811c10305869e3883ca"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "c7e2398b5ee85c8acd01acf8c113f343655b8e193caf23c3a966f675ce6c5cd8"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-gnu-cxx11-julia_version+1.11.1.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "53dad2ebda7fbeeeb39bfa166777e6d7fa23ac2b"
+git-tree-sha1 = "872fde269ed2883b1ad8ed247a0a1a2007772461"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "a520a331e444b72fffa21f4b0c939b29b461e123cf8ee4a60feb2d2cadba2bc0"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "c068acadcaa9b10c26458009fa12af6f052b5f2579e77cb88014807d523b6ff0"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "11cd28a31734d4a79e4337d7976d05b6e5262370"
+git-tree-sha1 = "2f335c785672cd0b228f9f175d9c78d28b33de95"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "0bec7b7a936ba8e8ea7f1b28d1fb369f950ec6ca19ba5ddbd195a6fab9991db4"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "6b6302c3506e022f41a7e3824d41fa064d89dcd16d166d0aada1d49ec95b2208"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3dbc12c38bdf537fcfd768c0bfee921aeb56f018"
+git-tree-sha1 = "86737dba39a7ec6a486b49d15bebc2358dad401b"
 julia_version = "1.14.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "92f4fc01f6bb4a283bb6084c64bda9700fea06bb31c9f7bdbeba4bec3fe02b4e"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "0d2231b3e1a67a3c9cccad40e463081a5d7b8b72cf91b08c436f50d179c01f9b"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-gnu-cxx11-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "90356f06df154c8affadd33f8b7425b2de886ed5"
+git-tree-sha1 = "9d523f4ea38f397ce011fd1ece668240c8c4a4d3"
 julia_version = "1.15.0"
 libc = "glibc"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "df2e1116c411e9a95560dc053a7691cf62e87092ad752df5b0a233a50eadcfcd"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "3eaa5fc9cbb1295a6e1fee4da183048c9870b9a761d696c5d7cf963838801e2f"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-gnu-cxx11-julia_version+1.15.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3d98fe02212baa1cae93eff436302b34f767586b"
+git-tree-sha1 = "9829ae64a323ee6ae3132a1413e8a9521c54bd93"
 julia_version = "1.10.0"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "da815ebc4487a90bc62fc901239568be959b83f6da174f253afa333b1e59a404"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
+    sha256 = "71a6968bf8497aa96df296cc3b91569106a56520e318c3f4c208c0bb8ba2ba37"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-musl-cxx11-julia_version+1.10.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "74e8356e44c1671f8c1866ecd8830f3b772d927d"
+git-tree-sha1 = "044886d031c10922a39de322ae4c460d5e1585ff"
 julia_version = "1.11.1"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "41a0614a7ff6af3a315c439600b88d701f1e9771200c81ab7da174b320cbde02"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
+    sha256 = "8f534b9790dea0d1ca7ea77e98d7a62e4b3c2277ed0775dd36bd0179491e0f15"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-musl-cxx11-julia_version+1.11.1.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "574c93bae39c74749f0d167fa7933071e30638a9"
+git-tree-sha1 = "065803119aeb1e3b4b9a0204ee283745c479fd49"
 julia_version = "1.12.0"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "d2ee0e620fefc1a58195022e4ac9a6c20952eaa3d1203eef2d8023b821ff84d2"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "7780b7db91e791fef0f0cf44b380c70af6a57572c0690d82da0d05da419259de"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-musl-cxx11-julia_version+1.12.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2e481b3dde0d618c3dd5ff32a6dff4af5b4f4048"
+git-tree-sha1 = "7728a80d4ca5ead1bb116713767c58fcbe8293f0"
 julia_version = "1.13.0"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "e8a1fd2ba8d7ebb092c4c62f85d0c8b06d8cca8876378e9aaa0a7afb6f00ed9d"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "56f99de0437b41fc81d65c95afb89534a9213ca08c8c95730cc8e38a8e5a895f"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-musl-cxx11-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "e999528875b9a3ac086f2bbf1434acfa745329f6"
+git-tree-sha1 = "50cd944ee8a39d4ad4a53cfef3b2aa14aeda1235"
 julia_version = "1.14.0"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "ef3a2ba8008c0a147c680ce49ea6cf07c135ca680dd7e46652ca1d8435b4b153"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
+    sha256 = "74741fd0c300195679fbce7183e34464d31fc0c9f89a309e6849535872e397d3"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-musl-cxx11-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4e96aadc2419740c1f5d4554ff6a82a6713fe31a"
+git-tree-sha1 = "4549f6129fd0306f9832b47b3b8760b411960439"
 julia_version = "1.15.0"
 libc = "musl"
 os = "linux"
 
     [[libsingular_julia.download]]
-    sha256 = "d68d074baafaef2de0fa966510f9910f4b7a9944ff2aced805a225a6ecfad155"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-linux-musl-cxx11-julia_version+1.15.0.tar.gz"
+    sha256 = "a026219c2fdd6b2b2bf6bba290d5aea443fed9f2f2accab11f6a35c412cb073a"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-linux-musl-cxx11-julia_version+1.15.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "7ed9832d411d626d1e670a3679721f6542de451b"
+git-tree-sha1 = "2d910b44bdf5e012fd425c75e4cfed7d76cb1a9b"
 julia_version = "1.10.0"
 os = "freebsd"
 
     [[libsingular_julia.download]]
-    sha256 = "b914c37e985a0fbbb18f9b0344aee94848f52cf03d57ddc5770e871eb24a67a2"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-unknown-freebsd-julia_version+1.10.0.tar.gz"
+    sha256 = "06230e9783231c9b1a801fbe88c1ff1bc09daf30a58913083fc70926d4d68c76"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-unknown-freebsd-julia_version+1.10.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "5eef3e860657fceff44e1c2166648d6f37aa9d4c"
+git-tree-sha1 = "55a5606d5fd3db8b3e9bfd4b4f51e9b2227a82ff"
 julia_version = "1.11.1"
 os = "freebsd"
 
     [[libsingular_julia.download]]
-    sha256 = "25758c28a6830935d3d06e1337bd9ce5ce76100af482b0b80c64931ca0a9ca8e"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-unknown-freebsd-julia_version+1.11.1.tar.gz"
+    sha256 = "05ff09d593b92f99aca55ce73677fd1d5fa7c84028b121757bccde8317c25af3"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-unknown-freebsd-julia_version+1.11.1.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "9fc80542b9884a3d916910c54624917da56e6cb3"
+git-tree-sha1 = "c0dbb06da62aff42ddc5147292052a712fde9dad"
 julia_version = "1.12.0"
 os = "freebsd"
 
     [[libsingular_julia.download]]
-    sha256 = "7fd0d44815eaefc056dfa90e999335fc0a04fc652758e22576750ca77d2d8fdf"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-unknown-freebsd-julia_version+1.12.0.tar.gz"
+    sha256 = "c5cb9ff788cb85ad4a613fd8cfaa5a93983afbe95e06a542a20c9018087e3a33"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-unknown-freebsd-julia_version+1.12.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "46592c2367eb17814dc188a1bc8a2c1d26a9f27c"
+git-tree-sha1 = "4bf955c495ea24ecc29434a19a725242b33e53be"
 julia_version = "1.13.0"
 os = "freebsd"
 
     [[libsingular_julia.download]]
-    sha256 = "7945b44ceb9de5b0c453c430c4e72c4ddd8cea30a2975f508f2f78b777cde9ce"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-unknown-freebsd-julia_version+1.13.0.tar.gz"
+    sha256 = "74eb2d59c426859c0d91e00aaff5863f16cfa82a74f19a46c7505a006c992155"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-unknown-freebsd-julia_version+1.13.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "095af473f2ddac02f28d5c8a16efd9e6906f39b8"
+git-tree-sha1 = "4b5f77ff5f193a6dddf8e8f2ae4fa22560d56e2d"
 julia_version = "1.14.0"
 os = "freebsd"
 
     [[libsingular_julia.download]]
-    sha256 = "84a2a61ad35dbbb300dd6e371f873542680370d93866f4af0aa94d40518290dd"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-unknown-freebsd-julia_version+1.14.0.tar.gz"
+    sha256 = "9036d27437b7098f70daf5f79d985c2f3ad003c657863ca522e53cadd854893c"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-unknown-freebsd-julia_version+1.14.0.tar.gz"
 [[libsingular_julia]]
 arch = "x86_64"
-git-tree-sha1 = "3fdb241c82f28f2ca1e7c2eca8665396c9063fea"
+git-tree-sha1 = "eccd384df4565b0559cb6e188a34325c9fae2643"
 julia_version = "1.15.0"
 os = "freebsd"
 
     [[libsingular_julia.download]]
-    sha256 = "9eee667224476793123b30ad2a8afb580421b97a8c15e21f5082ae1d0b0de949"
-    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.20+0/libsingular_julia.v0.47.20.x86_64-unknown-freebsd-julia_version+1.15.0.tar.gz"
+    sha256 = "f9eb4e8614624895ce0561c29b91a350d32243f8df39a6f1aef8143d9ae985f0"
+    url = "https://github.com/JuliaBinaryWrappers/libsingular_julia_jll.jl/releases/download/libsingular_julia-v0.47.21+0/libsingular_julia.v0.47.21.x86_64-unknown-freebsd-julia_version+1.15.0.tar.gz"
